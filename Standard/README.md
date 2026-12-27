@@ -117,3 +117,11 @@ The automated conversion tests have passed. End-to-end Word validation remains t
 | tests/ | Test figures and Word validation script |
 | Output/ | Converted SVG and EMF files |
 | .runtime/ | Local application runtime data |
+
+## License and disclaimer
+
+Copyright (c) 2026 Bao-Huy Nguyen.
+
+The project's own source code is licensed under the GNU General Public License, version 3 (GPL-3.0-only). See the [LICENSE](../LICENSE) and [third-party notices](../THIRD-PARTY-NOTICES.md). Third-party components retain their respective licenses.
+
+This software is provided free of charge as a convenience tool for academic and research activities, without any warranty, to the extent permitted by applicable law. Users are responsible for verifying the accuracy and suitability of converted files, especially mathematical notation, fine lines, clipping and transparency. The GPL's warranty disclaimer and limitation of liability (sections 15 and 16) apply. No support or maintenance commitment is implied.
