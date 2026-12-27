@@ -65,3 +65,11 @@ The included two-page PDF in tests contains mathematical notation and fine lines
 ## Sharing
 
 Send the original portable ZIP. Output and .runtime may contain your converted figures and recent file paths after use. These are excluded from the distribution archive.
+
+## License and disclaimer
+
+Copyright (c) 2026 Bao-Huy Nguyen.
+
+The project's own source code is licensed under the GNU General Public License, version 3 (GPL-3.0-only). See `LICENSE` and `THIRD-PARTY-NOTICES.md` in the repository root or alongside the application files in the updated portable distribution. Third-party components retain their respective licenses.
+
+This software is provided free of charge as a convenience tool for academic and research activities, without any warranty, to the extent permitted by applicable law. Users are responsible for verifying the accuracy and suitability of converted files, especially mathematical notation, fine lines, clipping and transparency. The GPL's warranty disclaimer and limitation of liability (sections 15 and 16) apply. No support or maintenance commitment is implied.
