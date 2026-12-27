@@ -1,0 +1,16 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Runtime data and converted documents
+.runtime/
+Output/
+
+# Bundled third-party runtime and generated distributions
+/Portable/Inkscape/
+/Portable/*.zip
+/Portable/*.exe
+
+# Generated Word validation documents
+/Standard/tests/Word-*/
+/Portable/tests/Word-*/
